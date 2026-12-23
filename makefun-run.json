@@ -1,0 +1,9 @@
+{
+  "bounty": "One Line From Your Suitcase After the Trip",
+  "bounty_url": "https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d",
+  "repo": "https://github.com/lq-qingshao-office/makefun-suitcase-line",
+  "entrypoint": "main.py",
+  "output": "/output/entry.txt",
+  "transcript": "transcript.md",
+  "redacted": true
+}
